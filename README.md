@@ -10,9 +10,8 @@ small model can run.
 From the authors of **Program Learning with Verifiable Rewards: Distilling Expert Traces into
 Programs** (PLVR): [paper](https://arxiv.org/abs/2610.19148) ·
 [CoreThink research](https://corethink.ai/research). PLVR learns a reusable program from expert
-traces and runs it with a frozen model. This repo covers one part of that idea, finding the
-primitives in your traces. It does not include the paper's program search or runtime, and it does
-not reproduce the paper's results.
+traces and runs it with a frozen model. This repo is the primitive-mining part: it
+finds the reusable operations in your traces. Program search and the runtime are not included.
 
 **Program Synthesis will be available soon** See [Scope](#scope).
 
