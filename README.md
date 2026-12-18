@@ -7,6 +7,13 @@ Bring a corpus of traces. You get back a set of candidate operations that actual
 data, evidence for whether each one is separating anything real, and a prompt per operation that a
 small model can run.
 
+From the authors of **Program Learning with Verifiable Rewards: Distilling Expert Traces into
+Programs** (PLVR): [paper](https://arxiv.org/abs/2610.19148) ·
+[CoreThink research](https://corethink.ai/research). PLVR learns a reusable program from expert
+traces and runs it with a frozen model. This repo covers one part of that idea, finding the
+primitives in your traces. It does not include the paper's program search or runtime, and it does
+not reproduce the paper's results.
+
 **Program Synthesis will be available soon** See [Scope](#scope).
 
 ---
@@ -189,6 +196,20 @@ traces.jsonl
   └─ validate   per-cluster lift vs base rate; split-half stability
   └─ prompts    name, contract, exemplars, evidence-derived cautions
   └─ optimize   (optional) GEPA against a training set, selected on a holdout
+```
+
+## Citation
+
+```bibtex
+@misc{bhat2026programlearningverifiablerewards,
+      title={Program Learning with Verifiable Rewards: Distilling Expert Traces into Programs},
+      author={Vishvesh Bhat and Muhammad Ahmed Mohsin and Asad Aali},
+      year={2026},
+      eprint={2610.19148},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2610.19148},
+}
 ```
 
 ## License
